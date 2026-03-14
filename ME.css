@@ -1,0 +1,53 @@
+html{
+    background-color: black;
+}
+div{
+    height: 185px;
+    width: 185px;
+}
+#fst{
+    background-color: yellow;
+    margin-left: 380px;
+}
+#snd{
+    background-color: palevioletred;
+    margin-left: 190px;
+}
+#thrd{
+    background-color: green;
+    margin-left: 380px;
+}
+#frth{
+    background-color: blue;
+    margin-left: 190px;
+}
+#fv{
+    background-color: burlywood;
+    margin-left: 380px;
+}
+#sx{
+    background-color: coral;
+    margin-left: 190px;
+}
+#sevn{
+    background-color: crimson;
+    margin-left: 380px;
+}
+#egt{
+    background-color: brown;
+    margin-left: 190px;
+}
+#nne{
+    background-color: darkolivegreen;
+    margin-left: 380px;
+}
+#tn{
+    background-color: deeppink;
+    margin-left: 190px;
+}
+.pic{
+    height: 180px;
+    width: 180px;
+    border:5px solid white;
+    text-align: center;
+}
